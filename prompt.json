@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "type": "prompts",
+  "slug": "unit-test-suite",
+  "displayName": "Comprehensive Vitest Unit Test Suite",
+  "version": "1.0.0",
+  "category": "testing",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Generates a high-signal Vitest test suite covering happy paths, edge cases, error codes, and isolation.",
+  "variables": [
+    "module"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/unit-test-suite#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/unit-test-suite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/unit-test-suite.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/unit-test-suite"
+  }
+}
